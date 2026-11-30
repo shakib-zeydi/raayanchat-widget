@@ -28,7 +28,7 @@ function initWidget() {
     document.currentScript || document.querySelector("script[data-website-id]");
 
   const websiteId = currentScript?.getAttribute("data-website-id") ||
-    (import.meta.env.DEV ? new URLSearchParams(window.location.search).get("website_id") : null) || "01m89mbgarg8xyvgx66vgkzann";
+    (import.meta.env.DEV ? new URLSearchParams(window.location.search).get("website_id") : null) || import.meta.env.VITE_DEV_WIDGET_ID;
   const themeColor =
     currentScript?.getAttribute("data-theme-color") || "#09c82c";
 
