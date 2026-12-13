@@ -12,7 +12,7 @@ function injectFontToHead() {
   link.rel = "stylesheet";
   // یا لینک CDN وزیرمتن یا آدرس vazirmatn.css روی هاست خودتان:
   link.href =
-    "https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css";
+    "https://lib.arvancloud.ir/vazir-font/33.003/Vazirmatn-font-face.css";
   document.head.appendChild(link);
 }
 
